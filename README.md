@@ -1,8 +1,8 @@
 # makefun-x-boost-20261231
 
-![make.fun badge](https://make.fun/api/competitions/boost-x-daily-20261230-2000/badge?repo=lucas-yang-0423/makefun-x-boost-20261231)
-![make.fun rank](https://make.fun/api/competitions/boost-x-daily-20261230-2000/rank?repo=lucas-yang-0423/makefun-x-boost-20261231)
-![make.fun reward](https://make.fun/api/competitions/boost-x-daily-20261230-2000/reward?repo=lucas-yang-0423/makefun-x-boost-20261231)
+![make.fun badge](https://make.fun/badge/boost-x-daily-20261230-2000.svg)
+![make.fun rank](https://make.fun/badge/boost-x-daily-20261230-2000/lucas-yang-0423/makefun-x-boost-20261231/rank.svg)
+![make.fun reward](https://make.fun/badge/boost-x-daily-20261230-2000/lucas-yang-0423/makefun-x-boost-20261231/reward.svg)
 
 Boost make.fun's newest posts on X — entry for the [make.fun bounty](https://make.fun/bounty/boost-x-daily-20261230-2000) (boost-x-daily-20261230-2000).
 
